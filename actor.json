@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1"
+  ],
+  "id": "https://raw.githubusercontent.com/fiddur/ap-tryout-pr917/main/actor.json",
+  "type": "Person",
+  "preferredUsername": "aptest",
+  "name": "AP Tryout Bot",
+  "inbox": "http://172.28.0.1:8899/inbox",
+  "endpoints": {
+    "sharedInbox": "http://172.28.0.1:8899/inbox"
+  },
+  "icon": {
+    "type": "Image",
+    "mediaType": "image/svg+xml",
+    "url": "https://raw.githubusercontent.com/fiddur/aurboda/main/apps/web/public/logo.svg"
+  },
+  "publicKey": {
+    "id": "https://raw.githubusercontent.com/fiddur/ap-tryout-pr917/main/actor.json#main-key",
+    "owner": "https://raw.githubusercontent.com/fiddur/ap-tryout-pr917/main/actor.json",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAl/RRWyIgFCgAP2E4AsE2\nsFEQMhj43Zj943wxdjDAh3hoBo6hyj10wjPZYDlYBKPwEAH70UZcl0wLcHy9lT0P\n819mqZQ5fNauw3H7IFHnoCjnwJ2al9ZFtL4t46TcBhbz+FRu4FLIGe2tiAoR7thg\narY4BN6Cbl8fqXtpEW4+I9Mn7tHN2glkDie7vfDnm80ECDEXoHzn6VwOeaD3Vnj0\nAL1UpddCCz6N1JR9nKx3uLH1Wy3lIE8ulLpVEwRgeNHnOEeIxETgmUpVp8LjsWYd\n3IzSxXOZQuvE+DwJTyOeNh5t4st1R4YJ2xxHudKPMCQAP3kU2m4ipyXLrCQn+g8N\nowIDAQAB\n-----END PUBLIC KEY-----\n"
+  }
+}
